@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - favorites.txt
+      - reality_keywords.txt
+      - build_arabic.py
+      - build_reality.py
 
 permissions:
   contents: write
@@ -13,12 +19,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build playlist
+      - name: Build Arabic playlist
         run: python3 build_arabic.py
-      - name: Save playlist
+      - name: Build reality playlist
+        run: python3 build_reality.py
+      - name: Save playlists
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add arabic.m3u
-          git diff --cached --quiet || git commit -m "Update Arabic playlist"
+          git add arabic.m3u reality.m3u
+          git diff --cached --quiet || git commit -m "Update playlists"
           git push
