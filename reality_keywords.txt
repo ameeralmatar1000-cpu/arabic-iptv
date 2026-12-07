@@ -1,0 +1,14 @@
+# Words to look for in channel names (one per line, capital letters don't matter).
+# A channel is included if its name contains any of these words.
+reality
+big brother
+star academy
+gran hermano
+grande fratello
+survivor
+love island
+the voice
+idol
+x factor
+got talent
+masterchef
