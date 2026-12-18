@@ -63,10 +63,18 @@ https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 #EXTINF:-1 tvg-id="AlMasriyah.eg@SD" tvg-logo="https://i.ibb.co/Kx7wmXCQ/almasriya.png" group-title="Egypt",Al Masriyah (1080p)
 http://185.9.2.18/chid_247/index.m3u8
+#EXTINF:-1 tvg-id="AlQaheraNews.eg@SD" tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="Egypt",Al Qahera News (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 #EXTINF:-1 tvg-id="AlfathSonnahTV.eg@SD" tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="Egypt",Alfath Sonnah TV (1080p)
 https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
 #EXTINF:-1 tvg-id="ATVSat.us@SD" tvg-logo="https://i.imgur.com/pwM5txv.png" group-title="Egypt",ATVSat (1080p) [Not 24/7]
 https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CBC.eg@SD" tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="Egypt",CBC (Egypt) (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 tvg-id="CBCDrama.eg@SD" tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="Egypt",CBC Drama (720p)
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 tvg-id="CBCSofra.eg@SD" tvg-logo="https://i.imgur.com/YAdk2WR.png" group-title="Egypt",CBC Sofra (720p)
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 #EXTINF:-1 tvg-id="CopticTV.eg@SD" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png" group-title="Egypt",Coptic TV (720p) [Not 24/7]
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="DMC.eg@SD" tvg-logo="https://i.imgur.com/iy70Xxr.png" group-title="Egypt",DMC (720p)
@@ -77,8 +85,12 @@ http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 https://9090video.mobtada.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ElbesharaGTV.us@SD" tvg-logo="https://i.imgur.com/b0Wx7pE.png" group-title="Egypt",Elbeshara GTV (1080p) [Not 24/7]
 http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="HyaTV.eg@SD" tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="Egypt",Hya TV (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=187
+#EXTINF:-1 tvg-id="ExtraLive.eg@SD" tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="Egypt",Extra Live (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+#EXTINF:-1 tvg-id="ExtraNews.eg@SD" tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="Egypt",Extra News (1080p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+#EXTINF:-1 tvg-id="HyaTV.eg@SD" tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="Egypt",Hya TV (576p)
+http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 #EXTINF:-1 tvg-id="KoogiTV.eg@SD" tvg-logo="https://i.imgur.com/zojMTP9.png" group-title="Egypt",Koogi TV (1080p)
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Mazzika.eg@SD" tvg-logo="https://i.imgur.com/P7PUHIx.png" group-title="Egypt",Mazzika (576p)
@@ -391,6 +403,12 @@ http://45.63.116.205/hls/stream1.m3u8
 http://45.63.116.205/hls3/stream1.m3u8
 #EXTINF:-1 tvg-id="RoyaTV.jo@SD" tvg-logo="https://i.imgur.com/WX80rty.png" group-title="Jordan",Roya TV (Jordan) (1080p)
 https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlBawadiTV.kw@SD" tvg-logo="https://i.imgur.com/i3FRml2.png" group-title="Kuwait",Al-Bawadi TV (720p)
+http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+#EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-logo="https://i.imgur.com/ZohZFuq.png" group-title="Kuwait",Alrai TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
+#EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-logo="https://i.imgur.com/aiK384O.png" group-title="Kuwait",Alshahed TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw@SD" tvg-logo="https://i.imgur.com/pHpFGeg.png" group-title="Kuwait",Ch4Teen Documentary (1080p)
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 tvg-id="KTV1.kw@SD" tvg-logo="https://i.imgur.com/kG0d8Ay.png" group-title="Kuwait",KTV 1 (1080p)
@@ -603,6 +621,8 @@ http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
 #EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="Qatar",Alkass SHOOF 2 (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1 tvg-id="AlkassSHOOF3.qa@SD" tvg-logo="https://shoof.alkass.net/assets/images/shoof3.png" group-title="Qatar",Alkass SHOOF 3 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
 #EXTINF:-1 tvg-id="AlkassSix.qa@SD" tvg-logo="https://i.imgur.com/CrPSPSC.png" group-title="Qatar",Alkass Six (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
 #EXTINF:-1 tvg-id="AlkassTen.qa@SD" tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="Qatar",Alkass Ten (1080p)
@@ -613,6 +633,8 @@ http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
 #EXTINF:-1 tvg-id="Baraem.qa@SD" tvg-logo="https://i.imgur.com/7woV4Cz.png" group-title="Qatar",Baraem (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
+#EXTINF:-1 tvg-id="beIN4K.qa@UHD" tvg-logo="https://i.imgur.com/TTxh9tZ.png" group-title="Qatar",beIN 4K (2160p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="Qatar",beIN Movies 1 Premiere (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="Qatar",beIN Movies 2 Action (720p)
@@ -633,6 +655,20 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra2.qa@SD" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="Qatar",beIN Sports Xtra 2 (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra3.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png" group-title="Qatar",beIN Sports Xtra 3 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra4.qa@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10" group-title="Qatar",beIN Sports Xtra 4 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra5.qa@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10" group-title="Qatar",beIN Sports Xtra 5 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra6.qa@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10" group-title="Qatar",beIN Sports Xtra 6 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra7.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png" group-title="Qatar",beIN Sports Xtra 7 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra8.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png" group-title="Qatar",beIN Sports Xtra 8 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra9.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" group-title="Qatar",beIN Sports Xtra 9 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
 #EXTINF:-1 tvg-id="LibyaAlAhrarTV.qa@SD" tvg-logo="https://i.imgur.com/xkQKVGi.png" http-referrer="https://player.castr.com" group-title="Qatar",Libya Al Ahrar TV (1080p)
 #EXTVLCOPT:http-referrer=https://player.castr.com
 https://stream-hls.castr.net/64490fcefe045f1b63012886/live_22d9a1f0c69c11ee9441219c2cc6d61f/index.fmp4.m3u8
@@ -782,8 +818,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62
 http://live2.alalam.ir/alalam.m3u8
 #EXTINF:-1 tvg-id="AlikhbariaSyria.sy@SD" tvg-logo="https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp" group-title="Syria",Alikhbaria Syria (1080p)
 http://185.9.2.18/chid_423/index.m3u8
-#EXTINF:-1 tvg-id="Althania.sy@SD" tvg-logo="https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg" group-title="Syria",Althania (1080p)
-https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HalabTodayTV.sy@SD" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="Syria",Halab Today TV (1080p)
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Prime.sy@HD" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="Syria",Prime (Syria) (1080p)
@@ -824,6 +858,8 @@ https://alpha.tv.online.tm/hls/ch007.m3u8
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMashhad.ae@SD" tvg-logo="https://i.imgur.com/6G6fxs5.png" group-title="United Arab Emirates",Al Mashhad (1080p)
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="United Arab Emirates",Al Safwa (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 #EXTINF:-1 tvg-id="AlShallalTV.ae@SD" tvg-logo="https://i.imgur.com/otAHLRo.png" group-title="United Arab Emirates",Al Shallal TV (1080p)
 https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSharqiyaMinKabla.ae@SD" tvg-logo="https://i.imgur.com/m4qheI4.png" group-title="United Arab Emirates",Al Sharqiya Min Kabla (1080p)
