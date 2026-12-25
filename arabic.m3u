@@ -9,6 +9,8 @@ http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
 #EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="Algeria",Amou Yazid TV (576p)
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="BahiaTV.dz@SD" tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="Algeria",Bahia TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 tvg-id="BerbereTV.fr@SD" tvg-logo="https://i.imgur.com/Uc2PAmL.png" group-title="Algeria",Berbere TV (1080p)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
 #EXTINF:-1 tvg-id="CNA.dz@SD" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Algeria",CNA (Algeria) (360p) [Not 24/7]
@@ -63,6 +65,10 @@ https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlGhadTV.eg@SD" tvg-logo="https://i.imgur.com/ga6NXb9.png" group-title="Egypt",Al Ghad TV (1080p)
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas.eg@SD" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png" group-title="Egypt",Al Kahera Wal Nas (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg@SD" tvg-logo="https://i.imgur.com/5GVcS8t.png" group-title="Egypt",Al Kahera Wal Nas 2 (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 #EXTINF:-1 tvg-id="AlMasriyah.eg@SD" tvg-logo="https://i.ibb.co/Kx7wmXCQ/almasriya.png" group-title="Egypt",Al Masriyah (1080p)
 http://185.9.2.18/chid_247/index.m3u8
 #EXTINF:-1 tvg-id="AlQaheraNews.eg@SD" tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="Egypt",Al Qahera News (1080p)
@@ -122,6 +128,8 @@ https://nogoumtv.nrpstream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg@SD" tvg-logo="https://i.imgur.com/dGlKoLW.png" http-referrer="https://rotana.net/" group-title="Egypt",Rotana Cinema Egypt (1080p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="TeN.eg@SD" tvg-logo="https://i.imgur.com/gMnn6PD.png" group-title="Egypt",TeN (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="Egypt",Watan TV (1080p)
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ERiTV1.er@SD" tvg-logo="https://i.imgur.com/bTR0Huw.png" group-title="Eritrea",ERi-TV 1 (576p)
@@ -162,6 +170,8 @@ https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
 https://streamer3.premio.link/alqamar/playlist.m3u8
 #EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-logo="https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png" group-title="International",Alarabiya (1080p)
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@World" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="International",Arirang TV (1080p)
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AsharqDiscovery.sa@SD" tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="International",Asharq Discovery (1080p)
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="AsharqDocumentary.sa@SD" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="International",Asharq Documentary (1080p)
@@ -425,8 +435,6 @@ http://45.63.116.205/hls4/stream1.m3u8
 http://45.63.116.205/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="RotanaTarabJordanCityView.jo@SD" tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="Jordan",Rotana Tarab Jordan City View (720p) [Not 24/7]
 http://45.63.116.205/hls3/stream1.m3u8
-#EXTINF:-1 tvg-id="RoyaTV.jo@SD" tvg-logo="https://i.imgur.com/WX80rty.png" group-title="Jordan",Roya TV (Jordan) (1080p)
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlBawadiTV.kw@SD" tvg-logo="https://i.imgur.com/i3FRml2.png" group-title="Kuwait",Al-Bawadi TV (720p)
 http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 #EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-logo="https://i.imgur.com/ZohZFuq.png" group-title="Kuwait",Alrai TV (1080p)
